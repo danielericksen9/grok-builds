@@ -1,0 +1,259 @@
+{
+  "_comment": "Variant C1 based on variant C. Re-verify figures before any live post.",
+  "output": "../../out/japan_C1",
+  "kicker": "SAMPLE TEMPLATE DEMO  ·  EAST ASIA  ·  DEFENSE STRATEGY",
+  "title": [
+    "Japan's Defense ",
+    {
+      "text": "Jump",
+      "accent": true
+    }
+  ],
+  "subtitle": "5-year core defense plan rises from 43T yen to 66.3T yen ($411B est.)",
+  "bbox": [
+    123.37,
+    29.65,
+    151.33,
+    46.2
+  ],
+  "highlights": [
+    {
+      "country": "Japan",
+      "color": "#F5AE24",
+      "label": false,
+      "glow": false,
+      "focus": true,
+      "outline_width": 5,
+      "outline_color": "#FFD98A"
+    },
+    {
+      "country": "China",
+      "color": "#6F665B",
+      "label": false,
+      "glow": false
+    },
+    {
+      "country": "Russia",
+      "color": "#7D7162",
+      "label": false,
+      "glow": false
+    },
+    {
+      "country": "North Korea",
+      "color": "#5B5248",
+      "label": false,
+      "glow": false
+    },
+    {
+      "country": "South Korea",
+      "color": "#756653",
+      "label": false,
+      "glow": false
+    }
+  ],
+  "labels": [
+    {
+      "text": "CHINA",
+      "lon": 128.136,
+      "lat": 44.738,
+      "size": 52,
+      "color": "#FFFFFF",
+      "halo": 0,
+      "track": 0.5,
+      "avoid": false,
+      "condensed": false,
+      "dx": 0
+    },
+    {
+      "text": "RUSSIA",
+      "lon": 134.008,
+      "lat": 44.584,
+      "size": 50,
+      "color": "#FFFFFF",
+      "halo": 0,
+      "track": 0.5,
+      "avoid": false,
+      "condensed": false,
+      "dx": 0
+    },
+    {
+      "text": "NORTH\nKOREA",
+      "lon": 126.474,
+      "lat": 40.072,
+      "size": 38,
+      "color": "#FFFFFF",
+      "halo": 0,
+      "track": 0.5,
+      "avoid": false,
+      "condensed": true,
+      "dx": 0
+    },
+    {
+      "text": "SOUTH\nKOREA",
+      "lon": 127.919,
+      "lat": 36.297,
+      "size": 38,
+      "color": "#FFFFFF",
+      "halo": 0,
+      "track": 0.5,
+      "avoid": false,
+      "condensed": true,
+      "dx": 0
+    },
+    {
+      "text": "SEA OF JAPAN",
+      "lon": 134.64,
+      "lat": 41.346,
+      "size": 39,
+      "color": "#C6D8E9",
+      "halo": 0,
+      "track": 2,
+      "avoid": false,
+      "sea": true,
+      "weight": "SemiBold",
+      "dx": 0
+    },
+    {
+      "text": "EAST CHINA\nSEA",
+      "lon": 126.51,
+      "lat": 31.022,
+      "size": 36,
+      "color": "#C6D8E9",
+      "halo": 0,
+      "track": 2,
+      "avoid": false,
+      "sea": true,
+      "weight": "SemiBold",
+      "dx": 0
+    },
+    {
+      "text": "JAPAN",
+      "lon": 135.182,
+      "lat": 39.0,
+      "size": 104,
+      "color": "#F5AE24",
+      "halo": 0,
+      "track": 5,
+      "avoid": false,
+      "weight": "ExtraBold",
+      "dx": 0
+    },
+    {
+      "text": "PACIFIC OCEAN",
+      "lon": 136.718,
+      "lat": 31.639,
+      "size": 39,
+      "color": "#C6D8E9",
+      "halo": 0,
+      "track": 2,
+      "dx": 0,
+      "dy": 0,
+      "avoid": false,
+      "sea": true,
+      "weight": "SemiBold"
+    }
+  ],
+  "bottom": {
+    "height": 448,
+    "title": "5-year core defense plan",
+    "bars": {
+      "items": [
+        {
+          "label": "FY2023-27",
+          "value": 43,
+          "value_label": "43T yen (est.)"
+        },
+        {
+          "label": "FY2027-31",
+          "value": 66.3,
+          "value_label": "66.3T yen ($411B est.)",
+          "focus": true
+        }
+      ]
+    },
+    "stats": [
+      {
+        "value": "90T yen ($558B est.)",
+        "label": "Defense + related spending",
+        "note": "Total over the five years",
+        "color": "#F5AE24",
+        "size": 58
+      },
+      {
+        "value": "3% of GDP (est.)",
+        "label": "Annual spending target",
+        "note": "Expected by FY2031",
+        "size": 58
+      },
+      {
+        "value": "China $336B/yr",
+        "label": "Japan $62.2B/yr",
+        "note": "2025 annual spending (SIPRI)",
+        "size": 58
+      }
+    ]
+  },
+  "source": "Kyodo, Mainichi, AP, SIPRI · Map: Natural Earth",
+  "phone_text": "SAMPLE: Japan's next 5-year core defense plan rises to 66.3T yen ($411B est.).",
+  "fit": "contain",
+  "resolution": "10m",
+  "glow": false,
+  "border_width": 2.2,
+  "source_color": "#B8C2CE",
+  "source_size": 30,
+  "theme": {
+    "bg": "#0D1420",
+    "panel": "#172130",
+    "panel_line": "#3B4B5D",
+    "sea": "#0D2544",
+    "land": "#6F665B",
+    "border": "#C2B7A8",
+    "coast": "#B0A695",
+    "accent": "#F5AE24",
+    "accent2": "#F5AE24",
+    "muted": "#C0CAD5",
+    "soft": "#D5DDE5",
+    "bar": "#8A9BAE",
+    "rule": "#3B4B5D",
+    "signature_color": "#B8C2CE"
+  },
+  "insets": [
+    {
+      "position": "bottom-right",
+      "width": 520,
+      "height": 472,
+      "margin": 32,
+      "bbox": [
+        126.33,
+        25.858,
+        130.43,
+        28.744
+      ],
+      "title": "RYUKYU ISLANDS",
+      "title_size": 32,
+      "title_height": 60,
+      "border_color": "#C2B7A8",
+      "labels": [
+        {
+          "text": "OKINAWA",
+          "lon": 128.426,
+          "lat": 26.409,
+          "size": 40,
+          "color": "#F5AE24",
+          "halo": 0,
+          "anchor": "lm"
+        },
+        {
+          "text": "AMAMI",
+          "lon": 129.026,
+          "lat": 28.3,
+          "size": 32,
+          "color": "#ECEEEB",
+          "halo": 0,
+          "anchor": "rm",
+          "weight": "SemiBold"
+        }
+      ]
+    }
+  ]
+}
