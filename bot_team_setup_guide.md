@@ -1,5 +1,4 @@
 # Everyday Grok Bot Team Setup Guide
-*Staged public-safe draft, 2026-12-29. Source: distilled from Daniel Ericksen's shared bot rules and roster notes (Dec 27, 2026). Nothing private, no work-system details, and no financial balances included.*
 
 ## Why I built this
 > I'm not a software engineer. I'm an installation manager during the day, and a pretty normal guy who uses Grok Bots for a lot of stuff. My bots help me keep an eye on my money, make maps, and put together posts and Shorts for X and YouTube. I asked to join a program like this before just as a test user, because I figured I'm the kind of average person you're building this for. I'd love some help, and I'm happy to show you everything I'm building and tell you honestly what works and what doesn't.

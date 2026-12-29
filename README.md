@@ -1,5 +1,4 @@
 # Daniel Ericksen — Everyday Grok Bot Builds
-*Staged GitHub showcase README draft, 2026-12-29. Source: verified local project notes and live public links checked Dec 29, 2026. Nothing published yet — Daniel reviews and creates the repo himself.*
 
 > I'm not a software engineer. I'm an installation manager during the day, and a pretty normal guy who uses Grok Bots for a lot of stuff. My bots help me keep an eye on my money, make maps, and put together posts and Shorts for X and YouTube. I asked to join a program like this before just as a test user, because I figured I'm the kind of average person you're building this for. I'd love some help, and I'm happy to show you everything I'm building and tell you honestly what works and what doesn't.
 
@@ -33,7 +32,7 @@
 - **World of Aewrun:** Layered Tolkien-style topographical fantasy maps built from my own hand-drawn D&D campaign sketches, checked 1:1 against originals (private and unpublished).
 - **Paper-Trading Lab:** Strictly paper-only, educational rules test (5 open paper entries logged Dec 21, 2026 before fill; 0 closed yet) that logs every trade pre-entry and grades it dollar-for-dollar against buying SPY the same day. No real money moved.
 
-## What's in this repository (planned layout)
+## What's in this repository
 - `bot_team_setup_guide.md` — how a non-coder organizes 11+ Grok Bots with clear lanes, 0%-idle rules, and human-approval gates
 - `x_map_kit_template/` — cleaned, MIT-licensed Python template (`dark_geo_map.py`, `core.py`, `run_template.py`, sample JSON) for 4:5 data maps
 - `youtube_shorts_pipeline.md` — architecture write-up of the $0 local voice-to-Short pipeline and QA gate

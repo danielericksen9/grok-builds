@@ -1,5 +1,4 @@
 # Local $0 YouTube Shorts Pipeline (@BorderlineDan)
-*Staged public-safe draft, 2026-12-29. Source: distilled from Daniel Ericksen's Channel A video studio notes and QA logs (Dec 23–28, 2026). No private recordings, unpublished scripts, or channel revenue data included.*
 
 ## What it does
 I run a maps and geopolitics YouTube channel (**@BorderlineDan**) with 4 Shorts published live as of Dec 29, 2026, including [Reno, Nevada Is Farther West Than Los Angeles](https://youtube.com/shorts/yXKkWIsVxi4). Because I am not a video editor or software engineer, I had my Grok Bots build a 100% local, $0 pipeline on a Linux box that turns my raw voice recording and a finished map into a captioned, vertical 9:16 Short ready for my review.

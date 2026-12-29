@@ -1,7 +1,5 @@
 # X Map Kit — Dark Geo Map Template
 
-*Staged draft, 2026-12-29. Source: cleaned extract from Daniel Ericksen's local X Map Kit templates (built with Grok Bot for @Erickdanielson9).*
-
 Turn a small JSON spec into a finished **4:5 (1620x2025) JPG under 5 MB** with a source footer, automatic layout/bounds check, and an optional phone-feed preview.
 
 ## Why this exists
@@ -35,4 +33,4 @@ Flags:
 
 ## Data & license notes
 - Map geometry is intended for public-domain Natural Earth data (not bundled here; download from naturalearthdata.com).
-- Suggested license for the template code: MIT (see `LICENSE`; confirm before publishing).
+- The template code is available under the MIT License (see [LICENSE](LICENSE)).
